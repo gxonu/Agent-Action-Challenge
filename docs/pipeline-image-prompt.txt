@@ -1,0 +1,10 @@
+Generation: built-in image_gen (2026-10-13)
+Asset: assets/pipeline-overview.png
+
+Use case: infographic-diagram.
+Create a polished technical infographic for a GitHub README, wide landscape 1800x1000 approximately, white background, navy headings, teal and blue accents, crisp flat vector-like cards and arrows, ample whitespace, legible English labels. Title: "AI Agent Action Prediction". Subtitle: "Final architecture overview · 14-class classification".
+Main left-to-right numbered flow: 1 "Session input" with small lines "Metadata", "Conversation history", "Current prompt"; 2 "Structured serialization" with "v6 text markers", "Recent history", "Preserve current prompt"; 3 large "Encoder ensemble" container with three stacked cards "mmBERT · ModernBERT" / "768 tokens", "bge-m3 · XLM-R" / "512 tokens", "mDeBERTa-v3" / "512 tokens"; 4 "Conditional inference" with "Base predictions", "Low-confidence routing", "Weighted probabilities"; 5 "Class bias + argmax" leading to output "Next action" / "1 of 14 classes".
+Do NOT imply all three encoders execute for every sample. Encoder container connects to conditional inference as a conceptual model pool, not an exact routing specification.
+Bottom two horizontal supporting bands, visually distinct from inference: "TRAINING" with "Session-group validation → FGM + layer-wise learning rates → Full-data training (sim + au)"; "PACKAGING" with "Vocabulary pruning → Row-wise int8 storage → fp16 restoration".
+Bottom right restrained score badge: "Recorded best Public LB" / "0.78837" and "Initial mmBERT: 0.77585 | +0.01252".
+Small footer verbatim "Conceptual overview; exact v020 routing configuration is not preserved." Avoid invented model weights, exact routing percentages, runtime measurements, official baseline scores, trophies or ranking. Typography must be accurate, readable, consistently aligned. Clear arrows without intersections.

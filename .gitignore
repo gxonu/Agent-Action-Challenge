@@ -1,0 +1,22 @@
+# 대회 데이터·제출물은 약관상 공개 금지
+data/
+*.jsonl
+*.csv
+*.zip
+submissions/
+
+# 모델 가중치
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.npz
+*.npy
+
+# 캐시
+__pycache__/
+*.pyc
+
+# 비밀
+.secrets/
+*.env

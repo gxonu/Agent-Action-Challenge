@@ -1,0 +1,17 @@
+Tool: built-in image_gen
+Date: 2026-10-14
+Palette: white, navy, teal, light gray
+
+Create a new minimalist technical pipeline diagram for a GitHub machine learning project README. English only. Wide landscape approximately 1800x700, generous whitespace, flat vector-like scientific figure, crisp typography. STRICT palette maximum FOUR solid colors total: white #FFFFFF background, dark navy #182B49 text and outlines, teal #087F8C accents, light gray #EDF1F4 card backgrounds. No gradients, shadows, textures, photography or extra colors. No decorative illustrations or icons unless essential. Professional conference-paper architecture diagram style, simple rounded rectangles, precise arrows, consistent sizes and alignment.
+
+Title: "AI Agent Action Prediction"
+Subtitle: "Predict the next action from the current request and session context"
+
+Main pipeline left to right, five clear groups:
+1. "Session Input" card with three short lines: "Current request", "Conversation & action history", "Workspace state".
+2. "Context Construction" card with three short lines: "Label and combine fields", "Keep recent history", "Preserve current request".
+3. "Model Pool" container holding three equal small cards stacked vertically named exactly "mmBERT", "bge-m3", "mDeBERTa-v3". Small caption under these inside container "Complementary predictions". No architecture-specific task roles.
+4. "Conditional Ensemble" card with a tiny clear internal flow: "Base predictions" → "Confidence check"; from confidence check a straight path labelled "Confident" to "Combine predictions", and another path labelled "Uncertain" through "Additional model" to "Combine predictions". Keep this readable. This card can be wider than the other cards. The Model Pool is a conceptual source of models, not claiming all models execute for all examples.
+5. "Action Prediction" card with "Class-wise score adjustment", "Select highest-scoring action" and emphasized "1 of 14 actions".
+
+Draw outer flow arrows Session Input → Context Construction → Model Pool → Conditional Ensemble → Action Prediction. No arrow crossing text. Title and diagram only. Absolutely NO score panel, baseline comparison, performance percentages, training panel, packaging panel, competition constraints, 1GB, 10 minutes, token counts, v6 markers, footnotes, provenance, trophy, example strip, Korean, numbered steps, legends or long paragraphs. The purpose is only the essential inference workflow. Every word must be correctly spelled, readable and professionally typeset.

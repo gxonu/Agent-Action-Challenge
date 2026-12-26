@@ -1,0 +1,37 @@
+Tool: built-in image_gen
+
+Use case: infographic-diagram. Create a NEW Korean infographic for a GitHub portfolio README, aimed at nontechnical recruiters. Wide 3:2 landscape, very high resolution, white background, sophisticated navy/teal/blue palette, large beautiful fully legible Korean sans-serif typography, spacious professional editorial design. All explanation text in Korean; only model proper names and the metric name Macro-F1 may be English. No English section labels or internal implementation names. Avoid v6, text markers, argmax, tokens, int8, fp16, bias, class, serialization, encoder.
+Exact headline: "AI 코딩 에이전트의 다음 행동 예측"
+Exact subtitle: "사용자 요청과 이전 작업 기록을 읽고, 다음에 할 행동을 14가지 중 하나로 예측합니다."
+Under headline a subtle example strip labeled "예시" with quote "실패한 테스트를 고쳐줘" then "이전 작업 기록과 현재 상태 확인" then "파일 읽기 · 코드 수정 · 테스트 실행 등에서 예측". Clearly examples of possible predictions, NOT a fixed answer or executed actions.
+Main flow 5 numbered cards with clear arrows, in a roomy readable layout:
+1 title "작업 상황 읽기", lines "사용자의 현재 요청", "이전 대화와 작업 결과", "열린 파일과 테스트 상태".
+2 title "핵심 정보 정리", lines "최근 작업 흐름을 함께 전달", "긴 기록에서도 현재 요청 보존".
+3 title "세 모델의 판단 활용", lines "서로 다른 언어 이해 모델", small model names "mmBERT · bge-m3 · mDeBERTa", line "각 모델의 예측을 조합".
+4 title "어려운 사례 추가 검토", lines "기본 예측의 확신도 확인", "판단이 애매하면 추가 모델 사용".
+5 title "다음 행동 하나 선택", lines "행동별 예측 점수 보정", "파일 읽기 · 검색 · 수정 등", prominent "14가지 행동 중 1개".
+The model pool card is conceptual; do not imply all 3 execute every case.
+Bottom separate two areas:
+Area heading "제한된 환경에 맞춘 설계", three compact callouts "학습 기록 7만 건", "모델 파일 용량 줄이기", "추가 계산은 필요한 사례에 집중", small constraint "대회 제한: 제출 1GB · 예측 10분".
+Area heading "초기 팀 모델 대비 성과", large "77.585 → 78.837", subline "평가 점수 +1.252점 | 상대 향상 +1.61%", small explanation "공개 평가 Macro-F1을 100점 척도로 표시", small footnote "정확도나 최종 순위를 뜻하지 않습니다."
+Small overall footer "실험 기록에 기반한 최종 구성 개념도".
+No trophy, no invented ranking, no claimed business impact. Ensure Korean spelling exact and all sentences fit without crowding. Content hierarchy: project purpose, understandable process, constraints and measured outcome. Beautiful restrained icons, no robots dominating the visual.
+
+수정 내역: 요약 → 기록으로 표현 변경. 모델별 역할을 모두 행동 예측으로 통일. 임의의 예측 확률과 선택 강조 삭제. 상단 설명을 '상황에 따라 다음 행동이 달라집니다.'로 변경.
+
+추가 수정: 제목을 AI 코딩 에이전트의 다음 행동 예측으로 변경. 나머지 구성 유지. built-in image_gen 사용.
+
+
+Baseline 중심 비교 수정 (built-in image_gen):
+Edit the latest Korean infographic titled "AI 코딩 에이전트의 다음 행동 예측". Preserve all top title, example strip, five process cards, left bottom constraints panel, colors, Korean typography and overall layout. Replace ONLY the bottom-right performance panel completely. Remove "초기 팀 모델 대비 성과", 77.585, +1.252, +1.61%, and comparison arrow. New heading exactly "공식 기본 모델에서 개선한 점". Below it two compact text rows, clearly labeled: "기본 모델: 현재 요청의 단어로 예측" and "개선 모델: 작업 이력 + 세 모델의 판단 활용". Then a single large emphasized score "최종 평가 점수 78.837". Small caption "Macro-F1 0.78837을 100점 척도로 표시". Small final note "기본 모델의 공식 점수 확인 후 개선폭 산정". No numeric baseline, invented gain or suggestion comparison is quantitatively verified. Preserve every other region unchanged. Beautiful readable Korean.
+
+
+참가자 확인 baseline 반영 (built-in image_gen):
+Edit the latest Korean infographic titled "AI 코딩 에이전트의 다음 행동 예측". Change ONLY the bottom-right score panel. Preserve all other layout, text, icons, colors, title, process cards and bottom-left constraints panel exactly. Replace bottom-right panel contents with:
+Heading: "공식 baseline 대비 성과"
+Large numeric comparison: "43.120 → 78.837"
+Below, bold key result: "평가 점수 +35.717점"
+Next line: "상대 향상 +82.83%"
+Small explanatory caption: "Macro-F1: 0.4312 → 0.78837"
+Small provenance footnote: "baseline은 참가자 확인값 · 100점 척도 비교"
+Do not say accuracy or percentage point improvement. Ensure every digit is exact, particularly 43.120, 78.837, 35.717, 82.83, 0.4312, 0.78837. Elegant balanced Korean typography, readable at README scale. No trophy or ranking.
